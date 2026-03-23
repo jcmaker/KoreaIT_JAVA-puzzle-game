@@ -1,0 +1,7 @@
+# Eclipse / Java
+bin/
+*.class
+
+# macOS
+._*
+.DS_Store
